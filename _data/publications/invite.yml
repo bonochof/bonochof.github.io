@@ -1,4 +1,24 @@
 - title:
+    en: Toward Autonomous Social Interaction through Inner Speech in LLM Persona Agents
+    ja: LLMペルソナエージェントにおける内的発話を通した自律的な社会的対話の実現に向けて
+  author:
+    en:
+      - <span style="font-weight:bold;text-decoration:underline">Ryosuke Takata</span>
+      - Momoka Okayama
+      - Kiyoshi Izumi
+    ja:
+      - <span style="font-weight:bold;text-decoration:underline">高田 亮介</span>
+      - 岡山 桃果
+      - 和泉 潔
+  in:
+    title:
+      en: <a href="https://sites.google.com/view/ikegamilabsimposium" target="_blank">JSAI Joint Conference on Special Interest Groups on Artificial Intelligence (SIGAIs 2026)</a>
+      ja: <a href="https://sites.google.com/view/ikegamilabsimposium" target="_blank">人工知能学会合同研究会2026 (SIGAIs2026)</a>
+    date: Dec. 2026
+  refereed: false
+  oral-presentation: false
+
+- title:
     en: Agent Language Space Project
     ja: エージェント言語空間構想
   author:
