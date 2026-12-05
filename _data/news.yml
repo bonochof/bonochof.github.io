@@ -4,7 +4,7 @@
     ja: 人工知能学会合同研究会2026（SIGAIs2026）にて招待発表．タイトルは"LLMペルソナエージェントにおける内的発話を通した自律的な社会的対話の実現に向けて"．
 - date: 2026.09.08
   description:
-    en: Poster presentation at HUMAI Summer Session 2026. The title is "Emergence of Organized Collective Behavior from Kick the Can Game." And received the <span style="color:maroon;font-weight:bold">Poster Presentation Award</span>.
+    en: Poster presentation at HUMAI Summer Session 2026. The title is "Emergence of Organized Collective Behavior from Kick the Can Game." Received the <span style="color:maroon;font-weight:bold">Poster Presentation Award</span>.
     ja: HUMAI Summer Session 2026にてポスター発表．タイトルは"缶蹴り遊びから創発する組織化された集団行動"．<span style="color:maroon;font-weight:bold">ポスター発表賞</span>を受賞．
 - date: 2026.06.30
   description:
@@ -12,19 +12,19 @@
     ja: '共著論文プレプリントを掲載．タイトルは"OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents"．<a href="https://arxiv.org/abs/2606.31046" target="_blank">arXiv:2606.31046</a>'
 - date: 2026.06.17
   description:
-    en: Paper accepted at Collective Intelligence Journal. The title is "Evolution of Collective Behavior from Individually Optimized Chemotactic Agents."
+    en: Paper accepted for publication in the journal Collective Intelligence. The title is "Evolution of Collective Behavior from Individually Optimized Chemotactic Agents."
     ja: 主著論文がCollective Intelligence Journalに採択．タイトルは"Evolution of Collective Behavior from Individually Optimized Chemotactic Agents"．
 - date: 2026.06.09
   description:
-    en: Poster presentation at the 40th Annual Conference of the Japanese Society for Artificial Intelligence. The title is "Implementation of Inner Speech in LLM Persona Agents and Verification of Social Coordination Capabilities." And received the <span style="color:maroon;font-weight:bold">JSAI Annual Conference Award</span>.
+    en: Poster presentation at the 40th Annual Conference of the Japanese Society for Artificial Intelligence. The title is "Implementation of Inner Speech in LLM Persona Agents and Verification of Social Coordination Capabilities." Received the <span style="color:maroon;font-weight:bold">JSAI Annual Conference Award</span>.
     ja: 第40回人工知能学会全国大会にてポスター発表．タイトルは"LLMペルソナエージェントにおける内的発話の導入と社会的調整能力の検証"．<span style="color:maroon;font-weight:bold">全国大会優秀賞</span>を受賞．受賞記事は<a href="https://www.t.u-tokyo.ac.jp/topics/tp2026-11-13-001" target="_blank">こちら</a>．
 - date: 2026.05.19
   description:
-    en: Paper accepted at Artificial Life Journal. The title is "Communication, Embodiment, and Coordination in an El Farol Bar-Inspired LLM Society."
+    en: Paper accepted for publication in the journal Artificial Life. The title is "Communication, Embodiment, and Coordination in an El Farol Bar-Inspired LLM Society."
     ja: 主著論文がArtificial Life Journalに採択．タイトルは"Communication, Embodiment, and Coordination in an El Farol Bar-Inspired LLM Society"．
 - date: 2026.05.12
   description:
-    en: Accepted for a research grant from <span style="color:maroon;font-weight:bold">The Nippon Foundation HUMAI Program</span>. The research theme is "Emergence Mechanisms of Irrational Play Interactions in AI Agents."
+    en: Awarded a research grant from <span style="color:maroon;font-weight:bold">The Nippon Foundation HUMAI Program</span>. The research theme is "Emergence Mechanisms of Irrational Play Interactions in AI Agents."
     ja: <span style="color:maroon;font-weight:bold">日本財団HUMAIプログラム奨励金B</span>に採択．採択テーマは"AIエージェントにおける非合理な遊びのインタラクション創発メカニズムの解明"．
 - date: 2026.04.06
   description:
@@ -36,11 +36,11 @@
     ja: 〜池上高志退官記念〜 少年の心を持ち続ければ学は成るシンポジウム：生と死と死なない子供 にて口頭発表．タイトルは"エージェント言語空間構想"．
 - date: 2026.03.09
   description:
-    en: Accepted for a research grant from the <span style="color:maroon;font-weight:bold">Support Center for Advanced Telecommunications Technology Research (SCAT)</span>. The research theme is "Constructive Dialogue Support System Using Discourse Space Maps and Intellectually Curious Agents."
+    en: Awarded a research grant from the <span style="color:maroon;font-weight:bold">Support Center for Advanced Telecommunications Technology Research (SCAT)</span>. The research theme is "Constructive Dialogue Support System Using Discourse Space Maps and Intellectually Curious Agents."
     ja: <span style="color:maroon;font-weight:bold">テレコム先端技術研究支援センター（SCAT）研究助成</span>に採択．採択テーマは"言説空間マップと知的好奇心エージェントによる建設的対話支援システム"．
 - date: 2026.02.27
   description:
-    en: Accepted for a research grant from the <span style="color:maroon;font-weight:bold">Grant-in-Aid for Young Scientists</span>. The research theme is "Multi-Agent Language Emergence Based on Functional Requirements and Elucidation of Structuring Principles."
+    en: Awarded a <span style="color:maroon;font-weight:bold">JSPS Grant-in-Aid for Young Scientists (KAKENHI)</span>. The research theme is "Multi-Agent Language Emergence Based on Functional Requirements and Elucidation of Structuring Principles."
     ja: <span style="color:maroon;font-weight:bold">科研費（若手研究）</span>に採択．採択テーマは"機能的要請に基づくマルチエージェント言語創発とその構造化原理の解明"．
 - date: 2025.12.18
   description:
@@ -60,7 +60,7 @@
     ja: 主著論文プレプリントを掲載．タイトルは"Emergent Social Dynamics of LLM Agents in the El Farol Bar Problem"．<a href="https://arxiv.org/abs/2509.04537" target="_blank">arXiv:2509.04537</a>
 - date: 2025.06.01
   description:
-    en: Co-authored paper is out. The title is "Effects of Color Discrimination of Perceived Objects by Cognitive Speech Acts on the Reaction Time." The paper is <a href="https://doi.org/10.1587/transinf.2024HCP0004" target="_blank">here</a>.
+    en: Co-authored paper published in IEICE Transactions on Information and Systems. The title is "Effects of Color Discrimination of Perceived Objects by Cognitive Speech Acts on the Reaction Time." The paper is <a href="https://doi.org/10.1587/transinf.2024HCP0004" target="_blank">here</a>.
     ja: 共著論文を国際論文誌IEICE Transactions on Information and Systemsに掲載．タイトルは"Effects of Color Discrimination of Perceived Objects by Cognitive Speech Acts on the Reaction Time"．論文は<a href="https://doi.org/10.1587/transinf.2024HCP0004" target="_blank">こちら</a>．
 - date: 2025.05.29
   description:
@@ -68,7 +68,7 @@
     ja: 第39回人工知能学会全国大会にて口頭発表．タイトルは"LLMエージェントによるエルファロル・バー問題の解析"．
 - date: 2025.04.01
   description:
-    en: Appointed as a JSPS Research Fellow PD and Project Researcher at the Graduate School of Engineering, The University of Tokyo.
+    en: Appointed as a JSPS Research Fellow (PD) and Project Researcher at the Graduate School of Engineering, The University of Tokyo.
     ja: 日本学術振興会特別研究員（PD）および東京大学大学院工学系研究科特任研究員に就任．
 - date: 2025.03.24
   description:
@@ -80,11 +80,11 @@
     ja: 人工知能学会誌にて"人工知能学会×AI標準化 ─「標準化のプロセスに必要な人材とは」パネル討論レポート─"を掲載．記事は<a href="https://www.jstage.jst.go.jp/article/jjsai/40/2/40_221/_article/-char/ja/" target="_blank">こちら（会員限定）</a>．
 - date: 2024.12.13
   description:
-    en: Paper is out. The title is "Spontaneous Emergence of Agent Individuality Through Social Interactions in Large Language Model-Based Communities." The paper is <a href="https://doi.org/10.3390/e26121092" target="_blank">here</a>.
+    en: Paper published in Entropy. The title is "Spontaneous Emergence of Agent Individuality Through Social Interactions in Large Language Model-Based Communities." The paper is <a href="https://doi.org/10.3390/e26121092" target="_blank">here</a>.
     ja: 主著論文を国際論文誌Entropyに掲載．タイトルは"Spontaneous Emergence of Agent Individuality Through Social Interactions in Large Language Model-Based Communities"．論文は<a href="https://doi.org/10.3390/e26121092" target="_blank">こちら</a>．
 - date: 2024.12.05
   description:
-    en: The article about JSAI2024 award is posted on the website of the Graduate School of Arts and Sciences, The University of Tokyo. The article is <a href="https://www.c.u-tokyo.ac.jp/info/news/awardsandbook/20241205130000.html" target="_blank">here</a>.
+    en: An article about the JSAI2024 award was posted on the website of the Graduate School of Arts and Sciences, The University of Tokyo. The article is <a href="https://www.c.u-tokyo.ac.jp/info/news/awardsandbook/20241205130000.html" target="_blank">here</a>.
     ja: 東京大学大学院総合文化研究科のWebサイトに人工知能学会全国大会（JSAI2024）学生奨励賞の受賞記事が掲載．記事は<a href="https://www.c.u-tokyo.ac.jp/info/news/awardsandbook/20241205130000.html" target="_blank">こちら</a>．
 - date: 2024.12.03
   description:
@@ -100,7 +100,7 @@
     ja: 人工知能学会誌にて"学生フォーラム〔第125回〕和泉潔先生インタビュー「複雑系から因果AIへ：金融情報学の未来」"を掲載．記事は<a href="https://www.jstage.jst.go.jp/article/jjsai/39/6/39_977/_article/-char/ja/" target="_blank">こちら</a>．
 - date: 2024.10.14
   description:
-    en: Poster presentation at the 41st Annual Meeting of Japanese Cognitive Science Society (JCSS2024). The title is "Personality Differentiation through Collective Interaction of LLM Agents."
+    en: Poster presentation at the 41st Annual Meeting of the Japanese Cognitive Science Society (JCSS2024). The title is "Personality Differentiation through Collective Interaction of LLM Agents."
     ja: 日本認知科学会第41回大会にてポスター発表．タイトルは"LLMエージェントの集団インタラクションによる性格の分化"．
 - date: 2024.09.01
   description:
@@ -108,7 +108,7 @@
     ja: 人工知能学会誌にて"学生フォーラム〔第124回〕竹内勇剛先生インタビュー「知的大量生産時代のHAI」"を掲載．記事は<a href="https://www.jstage.jst.go.jp/article/jjsai/39/5/39_767/_article/-char/ja/" target="_blank">こちら</a>．
 - date: 2024.05.30
   description:
-    en: Oral presentation at the 38th Annual Conference of the Japanese Society for Artificial Intelligence. The title is "Emergence of New Strategies for Gaming through Collective Interaction of LLM Agents." And received the <span style="color:maroon;font-weight:bold">JSAI Annual Conference Student Incentive Award</span>.
+    en: Oral presentation at the 38th Annual Conference of the Japanese Society for Artificial Intelligence. The title is "Emergence of New Strategies for Gaming through Collective Interaction of LLM Agents." Received the <span style="color:maroon;font-weight:bold">JSAI Annual Conference Student Incentive Award</span>.
     ja: 第38回人工知能学会全国大会にて口頭発表．タイトルは"LLMエージェントの集団インタラクションを通したゲームの新しい戦略の創発"．<span style="color:maroon;font-weight:bold">全国大会学生奨励賞</span>を受賞．受賞記事は<a href="https://www.c.u-tokyo.ac.jp/info/news/awardsandbook/20241205130000.html" target="_blank">こちら</a>．
 - date: 2024.05.12
   description:
@@ -124,11 +124,11 @@
     ja: 人工知能学会全国大会（JSAI2024）の学生企画について紹介．動画は<a href="https://youtu.be/tbhB3Gdb9OA?feature=shared" target="_blank">こちら</a>．
 - date: 2024.03.07
   description:
-    en: Received the <span style="color:maroon;font-weight:bold">FOST Award</span> for my research results, which were funded by the foudation for the Fusion Of Science and Technology (FOST) as Principal Investigator.
+    en: Received the <span style="color:maroon;font-weight:bold">FOST Award</span> for research funded by the Foundation for the Fusion Of Science and Technology (FOST) as Principal Investigator.
     ja: 研究代表者として科学技術融合振興財団（FOST）で研究助成されていた研究成果が評価され，<span style="color:maroon;font-weight:bold">FOST新人賞</span>を受賞．授賞式の様子は<a href="https://youtu.be/t26DOIC9j-4?feature=shared" target="_blank">こちら</a>．
 - date: 2024.03.05
   description:
-    en: Oral presentation at the HAI Symposium 2024. The title is "Interaction of LLM Agents Emerging Individuality from Collectivity." And received the <span style="color:maroon;font-weight:bold">Student Encouragement Award</span>.
+    en: Oral presentation at the HAI Symposium 2024. The title is "Interaction of LLM Agents Emerging Individuality from Collectivity." Received the <span style="color:maroon;font-weight:bold">Student Encouragement Award</span>.
     ja: HAIシンポジウム2024にて口頭発表．タイトルは"集団の中から個性を創発させるLLMエージェントのインタラクション"．<span style="color:maroon;font-weight:bold">Student Encouragement Award</span>を受賞．
 - date: 2023.12.18
   description:
@@ -152,7 +152,7 @@
     ja: '国際会議ALIFE2023にてポスター発表．タイトルは"Evolving Collective AI: Simulation of Ants Communicating via Chemicals"．'
 - date: 2023.06.08
   description:
-    en: Organized the student session "What do people want from Artificial Intelligence" at JSAI2023.
+    en: Organized the student session "What Do People Want from AI?" at JSAI2023.
     ja: 2023年度人工知能学会全国大会（JSAI2023）にて学生企画セッション『人は人工知能に何を求めるのか』を企画・開催．Webサイトは<a href="https://www.ai-gakkai.or.jp/jsai2023/student" target="_blank">こちら</a>．
 - date: 2023.03.05
   description:
@@ -160,7 +160,7 @@
     ja: HAIシンポジウム2023にてポスター発表．タイトルは"進化計算と強化学習によるスリルのモデル化"．
 - date: 2023.02.17-2023.02.19
   description:
-    en: Developed the VR system for the VR installation work <a href="https://mtm2.alternativemachine.co.jp" target="_blank">"Mind Time Machine II"</a>.
+    en: Developed the VR system for the VR installation work <a href="https://mtm2.alternativemachine.co.jp" target="_blank">"Mind Time Machine II."</a>
     ja: 体験型VRインスタレーション作品<a href="https://mtm2.alternativemachine.co.jp" target="_blank">「マインド・タイム・マシンⅡ」</a>のVRシステムを開発．
 - date: 2022.11.23
   description:
@@ -180,11 +180,11 @@
     ja: 第4回人工生命研究会にてポスター発表．タイトルは"缶蹴り遊びのマルチエージェント強化学習による組織化された振る舞いの創発"．
 - date: 2022.03.17
   description:
-    en: Received master degree at the Shizuoka University Degree Conferral Ceremony, representing 378 students in the master's program. Also received the <span style="color:maroon;font-weight:bold">Dean's Award of Informatics</span>, for outstanding academic achievement. The article is <a href="https://www.inf.shizuoka.ac.jp/news/detail.html?CN=154671" target="_blank">here</a>.
+    en: Received my master's diploma on behalf of the 378 graduating master's students at the Shizuoka University Degree Conferral Ceremony. Also received the <span style="color:maroon;font-weight:bold">Department Head's Award of Informatics</span> for outstanding academic achievement. The article is <a href="https://www.inf.shizuoka.ac.jp/news/detail.html?CN=154671" target="_blank">here</a>.
     ja: 静岡大学学位記授与式にて，修士課程378人を代表して学位記受領．さらに学業成績優秀者として<span style="color:maroon;font-weight:bold">情報学専攻長賞</span>を受賞．記事は<a href="https://www.inf.shizuoka.ac.jp/news/detail.html?CN=154671" target="_blank">こちら</a>．
 - date: 2022.03.04-2022.03.05
   description:
-    en: Poster presentation at the Hyper Interdisciplinary Conference 2022. The title is "Development of a Cognitive Model of Thrill-Seeking." And he received the <span style="color:maroon;font-weight:bold">Career Design Research Center Award</span>.
+    en: Poster presentation at the Hyper Interdisciplinary Conference 2022. The title is "Development of a Cognitive Model of Thrill-Seeking." Received the <span style="color:maroon;font-weight:bold">Career Design Research Center Award</span>.
     ja: 超異分野学会 東京大会2022にてポスター発表．タイトルは"スリルを味わう認知モデルの開発"．<span style="color:maroon;font-weight:bold">キャリアデザイン研究センター賞</span>を受賞．
 - date: 2022.03.02-2022.03.03
   description:
@@ -192,11 +192,11 @@
     ja: HAIシンポジウム2022にて口頭発表．タイトルは"缶蹴りにおける強化学習を通した集団の組織化とダイナミクスの分析"．
 - date: 2021.12.23
   description:
-    en: Received an <span style="color:maroon;font-weight:bold">Outstanding Achievement Award</span> at Shizuoka University and was exempted from paying tuition for the second semester. The article is <a href="https://www.shizuoka.ac.jp/news/detail.html?CN=7777" target="_blank">here</a>.
+    en: Received an <span style="color:maroon;font-weight:bold">Outstanding Achievement Award</span> at Shizuoka University and was granted a full tuition waiver for the second semester. The article is <a href="https://www.shizuoka.ac.jp/news/detail.html?CN=7777" target="_blank">here</a>.
     ja: 静岡大学における<span style="color:maroon;font-weight:bold">成績優秀者賞</span>を受賞し，後期授業料が全額免除．記事は<a href="https://www.shizuoka.ac.jp/news/detail.html?CN=7777" target="_blank">こちら</a>．
 - date: 2021.12.17
   description:
-    en: Accepted for a research grant from the <span style="color:maroon;font-weight:bold">foudation for the Fusion Of Science and Technology (FOST)</span>. The research theme is "Developing NPCs that Thrill by Combining Instinct and Learned Value Functions." The result is <a href="http://www.fost.or.jp/images/pdf/subsidies/FOST-2021_hojo-kekka.pdf" target="_blank">here</a>.
+    en: Awarded a research grant from the <span style="color:maroon;font-weight:bold">Foundation for the Fusion Of Science and Technology (FOST)</span>. The research theme is "Developing NPCs that Experience Thrills by Combining Instinct and Learned Value Functions." The result is <a href="http://www.fost.or.jp/images/pdf/subsidies/FOST-2021_hojo-kekka.pdf" target="_blank">here</a>.
     ja: <span style="color:maroon;font-weight:bold">科学技術融合振興財団（FOST）</span>の研究補助金助成に採択．採択テーマは"本能と学習による価値を併せ持つことでスリルを味わうNPCの開発"．採択結果は<a href="http://www.fost.or.jp/images/pdf/subsidies/FOST-2021_hojo-kekka.pdf" target="_blank">こちら</a>．
 - date: 2021.09.03-2021.09.05
   description:
@@ -208,11 +208,11 @@
     ja: 第35回人工知能学会全国大会にて口頭発表（オンライン）．タイトルは"強化学習を用いた缶蹴りエージェントによる協調行動の獲得"．
 - date: 2021.03.17-2021.05.28
   description:
-    en: In the toio Do! contest, my work passed the first screening (idea solicitation), the second screening (work submission), and won the <span style="color:maroon;font-weight:bold">Special Jury Award</span> at the final judging session. The award-winning work is <a href="https://protopedia.net/prototype/2249" target="_blank">here</a>. And <a href="https://www.youtube.com/watch?v=cExEaZXYN9M&t=5262" target="_blank">here</a> is the judging process.
+    en: In the toio Do! contest, my work passed the first screening (idea solicitation), the second screening (work submission), and won the <span style="color:maroon;font-weight:bold">Special Jury Award</span> at the final judging session. The award-winning work is <a href="https://protopedia.net/prototype/2249" target="_blank">here</a>. A video of the judging is <a href="https://www.youtube.com/watch?v=cExEaZXYN9M&t=5262" target="_blank">here</a>.
     ja: toioの「Do!コン」にて，ロボット作品『toioで人工知能をつくろう ～ビジュアルプログラミングで強化学習～』を出展．第一次審査（アイデア公募），第二次審査（作品応募）を通過し，最終審査会で<span style="color:maroon;font-weight:bold">審査員特別賞</span>を受賞．受賞した作品は<a href="https://protopedia.net/prototype/2249" target="_blank">こちら</a>．審査の様子は<a href="https://www.youtube.com/watch?v=cExEaZXYN9M&t=5262" target="_blank">こちら</a>．
 - date: 2021.03.09-2021.03.10
   description:
-    en: Oral presentation (online) at the HAI Symposium 2021. The title is "Cooperation without Person Perception on Kick the Can Game." And received the <span style="color:maroon;font-weight:bold">Student Encouragement Award</span>.
+    en: Oral presentation (online) at the HAI Symposium 2021. The title is "Cooperation without Person Perception on Kick the Can Game." Received the <span style="color:maroon;font-weight:bold">Student Encouragement Award</span>.
     ja: HAIシンポジウム2021にて口頭発表（オンライン）．タイトルは"缶蹴りにおける他者知覚を必要としない協調の実現"．<span style="color:maroon;font-weight:bold">Student Encouragement Award</span>を受賞．
 - date: 2020.12.03
   description:
@@ -220,7 +220,7 @@
     ja: ロボットやろうぜ！ - toio & Unity 作品動画コンテスト -にて，YouTubeに投稿した動画が<span style="color:maroon;font-weight:bold">審査員特別賞</span>を受賞．受賞した動画は<a href="https://youtu.be/K_u8gzbbgoA" target="_blank">こちら</a>．
 - date: 2020.11.07
   description:
-    en: Participated in the 3rd Shizuoka Tech Plan Grand Prix with the HAI-NE team. Our title is "Interpersonal communication support based on HAI design methodology." And our team won the <span style="color:maroon;font-weight:bold">Grand Prize</span> (300,000 yen), the <span style="color:maroon;font-weight:bold">Yamaha Motor Prize</span> (100,000 yen), and the <span style="color:maroon;font-weight:bold">Hamamatsu Iwata Shinkin Bank Prize</span> (100,000 yen). The article is <a href="https://www.inf.shizuoka.ac.jp/news/detail.html?CN=154496" target="_blank">here</a>.
+    en: Participated in the 3rd Shizuoka Tech Plan Grand Prix with the HAI-NE team. Our title is "Interpersonal Communication Support Based on Human-Agent Interaction Design." Our team won the <span style="color:maroon;font-weight:bold">Grand Prize</span> (300,000 yen), the <span style="color:maroon;font-weight:bold">Yamaha Motor Prize</span> (100,000 yen), and the <span style="color:maroon;font-weight:bold">Hamamatsu Iwata Shinkin Bank Prize</span> (100,000 yen). The article is <a href="https://www.inf.shizuoka.ac.jp/news/detail.html?CN=154496" target="_blank">here</a>.
     ja: 第3回静岡テックプラングランプリにHAI-NE（ハイネ）チームで出場．発表タイトルは"HAIの設計手法に基づく対人コミュニケーション支援"．<span style="color:maroon;font-weight:bold">最優秀賞</span>（賞金30万円），<span style="color:maroon;font-weight:bold">ヤマハ発動機賞</span>（賞金10万円），<span style="color:maroon;font-weight:bold">浜松いわた信用金庫賞</span>（賞金10万円）のトリプル受賞．記事は<a href="https://www.inf.shizuoka.ac.jp/news/detail.html?CN=154496" target="_blank">こちら</a>．
 - date: 2020.10.17-2020.10.18
   description:
@@ -240,11 +240,11 @@
     ja: HAIシンポジウム2020にて口頭発表（オンライン）．タイトルは"強化学習を通したクリーチャによる協調行動の自動獲得"．
 - date: 2020.02.29-2020.03.01
   description:
-    en: 'Oral presentation (online) as a finalist at the 9th Science Intercollegiate Meeting. The title is "Analysis of Coevolution and Motivation in Action Game AI: A Case Study of Bomberman."'
+    en: 'Oral presentation (online) as a finalist at the 9th Science Intercollegiate. The title is "Analysis of Coevolution and Motivation in Action Game AI: A Case Study of Bomberman."'
     ja: 第9回サイエンス・インカレにてファイナリストとして口頭発表（オンライン）．タイトルは"アクションゲームAIにおける共進化と動機づけの分析～ボンバーマンを題材として～"．
 - date: 2019.12.12
   description:
-    en: Received an <span style="color:maroon;font-weight:bold">Outstanding Achievement Award</span> at Shizuoka University and was exempted from paying tuition for the second semester. The article is <a href="https://www.shizuoka.ac.jp/news/detail.html?CN=6136" target="_blank">here</a>.
+    en: Received an <span style="color:maroon;font-weight:bold">Outstanding Achievement Award</span> at Shizuoka University and was granted a full tuition waiver for the second semester. The article is <a href="https://www.shizuoka.ac.jp/news/detail.html?CN=6136" target="_blank">here</a>.
     ja: 静岡大学における<span style="color:maroon;font-weight:bold">成績優秀者賞</span>を受賞し，後期授業料が全額免除．記事は<a href="https://www.shizuoka.ac.jp/news/detail.html?CN=6136" target="_blank">こちら</a>．
 - date: 2019.10.06-2019.10.10
   description:
@@ -256,7 +256,7 @@
     ja: Yahoo! JAPAN主催の学生ハッカソン Hack U 2019 NAGOYA に参加．
 - date: 2019.03.02-2019.03.03
   description:
-    en: 'Oral presentation as a finalist at the 8th Science Intercollegiate. The title is "Self Learning Method for Discovering the Secret Tricks of Action Games: A Case Study of Super Mario Bros." And received the <span style="color:maroon;font-weight:bold">Special Jury Award</span> (50,000 yen). The article is <a href="http://www.inf.shizuoka.ac.jp/news/detail.html?CN=154274" target="_blank">here</a>.'
+    en: 'Oral presentation as a finalist at the 8th Science Intercollegiate. The title is "Self Learning Method for Discovering the Secret Tricks of Action Games: A Case Study of Super Mario Bros." Received the <span style="color:maroon;font-weight:bold">Special Jury Award</span> (50,000 yen). The article is <a href="http://www.inf.shizuoka.ac.jp/news/detail.html?CN=154274" target="_blank">here</a>.'
     ja: 第8回サイエンス・インカレにてファイナリストとして口頭発表．タイトルは"アクションゲームの裏技を発見する自己学習手法～スーパーマリオブラザーズを題材として～"．<span style="color:maroon;font-weight:bold">審査員特別賞</span>（賞金5万円）を受賞．記事は<a href="http://www.inf.shizuoka.ac.jp/news/detail.html?CN=154274" target="_blank">こちら</a>．
 - date: 2018.12.15
   description:
@@ -268,15 +268,15 @@
     ja: 地域づくりin静岡～アプリで実現する地方創生～アイデアソンに参加．<span style="color:maroon;font-weight:bold">ユニーク・アイデア賞</span>を受賞．記事は<a href="http://www.inf.shizuoka.ac.jp/news/detail.html?CN=154235" target="_blank">こちら</a>．
 - date: 2018.03.16
   description:
-    en: At the graduation ceremony of National Institute of Technology, Matsue College, he recieved <span style="color:maroon;font-weight:bold">The Institute of Electrical and Information Engineers Award</span>, the <span style="color:maroon;font-weight:bold">Distinguished Service Award</span>, the <span style="color:maroon;font-weight:bold">Outstanding Achievement Award</span>, and the <span style="color:maroon;font-weight:bold">Outstanding Graduate Student Award</span>.
+    en: At the graduation ceremony of National Institute of Technology, Matsue College, received <span style="color:maroon;font-weight:bold">The Institute of Electrical and Information Engineers Award</span>, the <span style="color:maroon;font-weight:bold">Distinguished Service Award</span>, the <span style="color:maroon;font-weight:bold">Outstanding Achievement Award</span>, and the <span style="color:maroon;font-weight:bold">Outstanding Graduate Award</span>.
     ja: 松江高専卒業式にて，<span style="color:maroon;font-weight:bold">電気情報学会賞</span>，<span style="color:maroon;font-weight:bold">功労賞</span>，<span style="color:maroon;font-weight:bold">優秀成績賞</span>，及び<span style="color:maroon;font-weight:bold">優秀卒業学生表彰</span>．
 - date: 2018.03.02-2018.03.03
   description:
-    en: Oral presentation at the 39th Annual Conference on Game Informatics. The title is "Proposal of A Self Learning Method to Discover Secret Tricks Using Infinite 1-up as The Theme." And he eceived the <span style="color:maroon;font-weight:bold">Young Scientist Encouragement Award</span>. The article is <a href="http://www.matsue-ct.jp/it/index.php/48-topics/topics2017b/311-topics20180327" target="_blank">here</a>.
+    en: Oral presentation at the 39th IPSJ Conference on Game Informatics. The title is "Proposal of A Self Learning Method to Discover Secret Tricks Using Infinite 1-up as The Theme." Received the <span style="color:maroon;font-weight:bold">Young Scientist Encouragement Award</span>. The article is <a href="http://www.matsue-ct.jp/it/index.php/48-topics/topics2017b/311-topics20180327" target="_blank">here</a>.
     ja: 第39回ゲーム情報学研究会にて口頭発表．タイトルは"無限1UPを題材としたアクションゲームの裏技を発見する自己学習手法の提案"．<span style="color:maroon;font-weight:bold">若手奨励賞</span>を受賞．記事は<a href="http://www.matsue-ct.jp/it/index.php/48-topics/topics2017b/311-topics20180327" target="_blank">こちら</a>．
 - date: 2017.03.25
   description:
-    en: Talked with Matz and Ayaka Ikezawa at the talk session of the 2nd Smalruby Programming Koshien.
+    en: Joined a talk session with Yukihiro "Matz" Matsumoto and Ayaka Ikezawa at the 2nd Smalruby Programming Koshien.
     ja: 第2回スモウルビー・プログラミング甲子園のトークセッションにて，まつもとゆきひろさん，池澤あやかさんと対談．
 - date: 2017.01.06-2017.01.08
   description:
@@ -284,7 +284,7 @@
     ja: 第58回プログラミング・シンポジウムにてポスター発表．タイトルは"第1回スモウルビー甲子園優勝プログラムと将来の展望"．
 - date: 2016.11.26-2016.11.27
   description:
-    en: Participated in "Challenge with RESAS-API! Hackathon for Regional Development in Shimane".
+    en: Participated in "Challenge with RESAS-API! Hackathon for Regional Development in Shimane."
     ja: RESAS-APIでチャレンジ！島根の地方創生ハッカソンに参加．
 - date: 2016.09.24
   description:
@@ -296,7 +296,7 @@
     ja: 松江オープンソースラボで開催されたスモウルビー・プログラミング甲子園体験セミナーにて講演．
 - date: 2016.09.10-2016.09.11
   description:
-    en: Participated in the Hiyaoroshi GO hackathon held at the old house "Fujinbo".
+    en: Participated in the Hiyaoroshi GO hackathon held at the traditional Japanese house "Fujinbo."
     ja: 古民家「風神坊」で開催されたひやおろしGO ハッカソンに参加．
 - date: 2016.08.29-2016.09.09
   description:
@@ -304,11 +304,11 @@
     ja: ネットワーク応用通信研究所のインターンシップに参加．
 - date: 2016.08.21
   description:
-    en: Won 1st place in the 100m breaststroke and 1st place in the 200m breaststroke at the 51st National Institute of Technology Championships. Also received a <span style="color:maroon;font-weight:bold">special commendation from the National College of Technology Athletic Meet</span> for winning the 100m breaststroke for three consecutive years.
+    en: Won 1st place in the 100m breaststroke and 1st place in the 200m breaststroke at the 51st National Institute of Technology Championships. Also received a <span style="color:maroon;font-weight:bold">special commendation at the National Institute of Technology Championships</span> for winning the 100m breaststroke for three consecutive years.
     ja: 第51回全国高専大会にて，100m平泳ぎ1位，200m平泳ぎ1位．100m平泳ぎ3年連続優勝により<span style="color:maroon;font-weight:bold">全国高等専門学校体育大会特別表彰</span>．
 - date: 2016.03.26
   description:
-    en: Participated in the finals of the first Smalruby Programming Koshien and <span style="color:maroon;font-weight:bold">won</span>. The article is <a href="https://www.matsue-ct.jp/it/index.php/44-topics/topics2015b/277-topics20160327" target="_blank">here</a>.
+    en: Participated in the finals of the 1st Smalruby Programming Koshien and <span style="color:maroon;font-weight:bold">won</span>. The article is <a href="https://www.matsue-ct.jp/it/index.php/44-topics/topics2015b/277-topics20160327" target="_blank">here</a>.
     ja: 第1回スモウルビー・プログラミング甲子園の決勝大会に出場し，<span style="color:maroon;font-weight:bold">優勝</span>．記事は<a href="https://www.matsue-ct.jp/it/index.php/44-topics/topics2015b/277-topics20160327" target="_blank">こちら</a>．
 - date: 2016.02.29-2016.03.04
   description:
@@ -316,7 +316,7 @@
     ja: Ruby合宿に参加し，Arduinoを用いたゲームを開発・発表．
 - date: 2016.02.21
   description:
-    en: Participated in the 164th Western Honshu Indoor Swimming Competition. Won the <span style="color:maroon;font-weight:bold">Outstanding Athlete Award</span> at the last swimming competition in high school.
+    en: Participated in the 164th Chugoku Regional Indoor Swimming Championships. Won the <span style="color:maroon;font-weight:bold">Outstanding Athlete Award</span> at the last swimming competition in high school.
     ja: 第164回中国室内水泳競技大会に出場．高校最後の水泳大会で<span style="color:maroon;font-weight:bold">優秀選手賞</span>を受賞．
 - date: 2016.01.11
   description:
@@ -328,7 +328,7 @@
     ja: 第50回全国高専大会にて，100m平泳ぎ1位，200m平泳ぎ1位．
 - date: 2015.07.12
   description:
-    en: Won the prefectural championships (1st place in the prefecture) in the 100m breaststroke and 200m breaststroke at the Shimane Prefectural Swimming Championships. The article is <a href="http://shimane-suiren.jp/publics/index/1/detail=1/b_id=5/r_id=129#block5-129" target="_blank">here</a>.
+    en: Won the 100m and 200m breaststroke titles at the Shimane Prefectural Swimming Championships. The article is <a href="http://shimane-suiren.jp/publics/index/1/detail=1/b_id=5/r_id=129#block5-129" target="_blank">here</a>.
     ja: 平成27年度島根県選手権水泳競技大会にて，100m平泳ぎ及び200m平泳ぎで県選手権（県内1位）を獲得．記事は<a href="http://shimane-suiren.jp/publics/index/1/detail=1/b_id=5/r_id=129#block5-129" target="_blank">こちら</a>．
 - date: 2014.08.24
   description:
@@ -336,7 +336,7 @@
     ja: 第49回全国高専大会にて，100m平泳ぎ1位，200m平泳ぎ2位．
 - date: 2014.07.13
   description:
-    en: Won the prefectural championship (1st place in the prefecture) in the 100m breaststroke at the Shimane Prefectural Swimming Championships. The article is <a href="http://shimane-suiren.jp/publics/index/1/detail=1/b_id=5/r_id=90#block5-90" target="_blank">here</a>.
+    en: Won the 100m breaststroke title at the Shimane Prefectural Swimming Championships. The article is <a href="http://shimane-suiren.jp/publics/index/1/detail=1/b_id=5/r_id=90#block5-90" target="_blank">here</a>.
     ja: 平成26年度島根県選手権水泳競技大会にて，100m平泳ぎで県選手権（県内1位）を獲得．記事は<a href="http://shimane-suiren.jp/publics/index/1/detail=1/b_id=5/r_id=90#block5-90" target="_blank">こちら</a>．
 - date: 2012.11.28
   description:
@@ -344,5 +344,5 @@
     ja: しまね調べ学習プレゼンテーションコンテストにて中学校代表で口頭発表し，<span style="color:maroon;font-weight:bold">優秀賞</span>を受賞．
 - date: 2011.09.02
   description:
-    en: Oral presentation as a representative of a junior high school at the 2011 Juvenile Claims Matsue Convention, and won the <span style="color:maroon;font-weight:bold">Excellence Award</span>.
+    en: Oral presentation as a representative of a junior high school at the 2011 Youth Speech Contest (Shonen no Shucho), Matsue, and won the <span style="color:maroon;font-weight:bold">Excellence Award</span>.
     ja: 平成23年度少年の主張 松江大会にて中学校代表で口頭発表し，<span style="color:maroon;font-weight:bold">優秀賞</span>を受賞．

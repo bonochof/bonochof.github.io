@@ -19,7 +19,7 @@ about:
     en: About
     ja: プロフィール
   description:
-    en: Ryosuke Takata was born in 1997. He completed graduate studies at the University of Tokyo (Takashi Ikegami Laboratory) and received a Ph.D. He is currently a Project Researcher at the University of Tokyo (Kiyoshi Izumi Laboratory), a Researcher at the Alternative Machine Inc., and a Researcher at the Simulacra Inc. His main research themes include artificial life, multi-agent simulation, evolutionary computation, reinforcement learning, and game informatics. He is also engaged in numerous system development projects as an engineer, including 3D CAD systems, VR systems, and reinforcement learning for collective play with small robots, while serving as a part-time lecturer at several universities. He also serves as an Editorial Committee Member of the Japanese Society for Artificial Intelligence (JSAI), a member of the JSAI Task Force for Future Generations, and a Technical Committee Member on Human Communication Science (HCS) for the Institute of Electronics, Information and Communication Engineers (IEICE). He enjoys programming and swimming.
+    en: Ryosuke Takata was born in 1997. He completed his doctoral studies at the University of Tokyo (Takashi Ikegami Laboratory) and received a Ph.D. He is currently a Project Researcher at the University of Tokyo (Kiyoshi Izumi Laboratory), a Researcher at Alternative Machine Inc., and a Researcher at Simulacra Inc. His main research themes include artificial life, multi-agent simulation, evolutionary computation, reinforcement learning, and game informatics. He is also engaged in numerous system development projects as an engineer, including 3D CAD systems, VR systems, and reinforcement learning for collective play with small robots, while serving as a part-time lecturer at several universities. He also serves as an Editorial Committee Member of the Japanese Society for Artificial Intelligence (JSAI), a member of the JSAI Task Force for Future Academic Society, and a member of the Technical Committee on Human Communication Science (HCS) of the Institute of Electronics, Information and Communication Engineers (IEICE). He enjoys programming and swimming.
     ja: 1997年 島根県松江市出身．東京大学大学院総合文化研究科修了（池上高志研究室）．学術博士．東京大学大学院工学系研究科 特任研究員（和泉潔研究室），Alternative Machine Inc. 研究員，Simulacra Inc. 研究員．主な研究テーマは，人工生命，マルチエージェントシミュレーション，進化計算，強化学習，ゲーム情報学．ニューラルネットワークやLLMなどの生成AIを用いたマルチエージェントモデルから創発するエージェントの個体性について研究している．また，3次元CADシステムや，VRシステム，小型ロボットによる集団遊びの強化学習などのシステム開発に取り組む傍ら，複数の大学で非常勤講師を務めている．人工知能学会編集委員，人工知能学会未来世代学会タスクフォース委員，電子情報通信学会HCS専門委員．好きなことは，プログラミングと水泳．
   education:
     en: Educational Background
@@ -49,7 +49,7 @@ about:
       en: Academic
       ja: アカデミア
       ut-ta:
-        en: Graduate School of Arts and Sciences, University of Tokyo
+        en: Graduate School of Arts and Sciences, The University of Tokyo
         ja: 東京大学大学院総合文化研究科
       jsps:
         en: Japan Society for the Promotion of Science (JSPS)
@@ -61,13 +61,13 @@ about:
         en: School of Network and Information, Senshu University
         ja: 専修大学ネットワーク情報学部
       ut-mzero:
-        en: Graduate School of Arts and Sciences, University of Tokyo
+        en: Graduate School of Arts and Sciences, The University of Tokyo
         ja: 東京大学大学院総合文化研究科
       tk-part:
         en: Faculty of Business Administration / Faculty of Education, Tokoha University
         ja: 常葉大学経営学部/教育学部
       ut-izumi:
-        en: Graduate School of Engineering, University of Tokyo
+        en: Graduate School of Engineering, The University of Tokyo
         ja: 東京大学大学院工学系研究科
       su-research:
         en: Graduate School of Science and Technology, Shizuoka University
@@ -91,10 +91,10 @@ about:
         en: 'Part-time lecturer<br>　1st semester: "Applied Programming 2"<br>　2nd semester: "Operating System"'
         ja: 兼任講師<br>　前期『応用プログラミング2』<br>　後期『オペレーティングシステム』
       dc2:
-        en: Research fellow DC2
+        en: Research fellow (DC2)
         ja: 特別研究員（DC2）
       pd:
-        en: Research fellow PD
+        en: Research fellow (PD)
         ja: 特別研究員（PD）
       tk-ptl:
         en: 'Part-time lecturer<br>　1st semester: "Programming", "Information Literacy 1"<br>　2nd semester: "Programming", "Information Literacy 2", "Information Network"'
@@ -130,13 +130,13 @@ about:
         en: Researcher
         ja: 研究員
       mtm2:
-        en: VR development of the installation work <a href="https://mtm2.alternativemachine.co.jp" target="_blank">"Mind Time Machine II"</a> (outsourced)
+        en: VR development of the installation work <a href="https://mtm2.alternativemachine.co.jp" target="_blank">"Mind Time Machine II"</a> (contract work)
         ja: 体験型VRインスタレーション作品<a href="https://mtm2.alternativemachine.co.jp" target="_blank">「マインド・タイム・マシンⅡ」</a>VRシステム開発（業務委託）
       cad:
-        en: 3D CAD software development (outsourced)
+        en: 3D CAD software development (contract work)
         ja: 3次元CADソフトウェア開発（業務委託）
       image:
-        en: Image processing software development (outsourced)
+        en: Image processing software development (contract work)
         ja: 画像処理アプリケーション開発（業務委託）
     swimming:
       en: Swimming
@@ -160,13 +160,13 @@ about:
         en: HAYAO NAKAYAMA Foundation for Science & Technology and Culture
         ja: 中山隼雄科学技術文化財団
       highschool-coach:
-        en: Next generation researcher coach
+        en: Research coach, Next-Generation Researcher Grant Program
         ja: 次世代研究者助成事業 研究コーチ
       ikeda:
         en: IKEDA SCIENTIFIC Co., Ltd.
         ja: 株式会社 池田理化
       junior-class:
-        en: Bridge fellow (organizing Science Class for Children)
+        en: Bridge fellow (organized science classes for children)
         ja: ブリッジフェロー（「子供のための理科教室」を企画・開催）
   society:
     en: Academic Societies
@@ -202,8 +202,14 @@ about:
       en: The 40th Annual Conference of the Japanese Society for Artificial Intelligence, 2026
       ja: 2026年度人工知能学会全国大会
     jsai2026-award-d:
-      en: Conference Committee Member (Award)
+      en: Conference Committee Member (Awards)
       ja: 大会運営委員（表彰担当）
+    jsai2027-oral:
+      en: The 41st Annual Conference of the Japanese Society for Artificial Intelligence, 2027
+      ja: 2027年度人工知能学会全国大会
+    jsai2027-oral-d:
+      en: Conference Committee Member (Oral Sessions)
+      ja: 大会運営委員（オーラルセッション担当）
     jsai-editor:
       en: Editorial Committee, The Japanese Society for Artificial Intelligence
       ja: 人工知能学会 編集委員会
@@ -226,16 +232,22 @@ about:
       en: HCS Committee Member
       ja: HCS専門委員
     ieice2026:
-      en: The Institute of Electronics, Information and Communication Engineers General Conference
+      en: IEICE General Conference 2026
       ja: 2026年電子情報通信学会総合大会
     ieice2026-d:
+      en: Program Committee Member
+      ja: プログラム編成委員
+    ieice2027:
+      en: IEICE General Conference 2027
+      ja: 2027年電子情報通信学会総合大会
+    ieice2027-d:
       en: Program Committee Member
       ja: プログラム編成委員
   programming:
     en: Programming Skills
     ja: プログラミング歴
     c:
-      en: Since my first year of technical college.
+      en: Started in my first year at KOSEN (technical college).
       ja: 高専1年生の授業でHello Worldした　なんでもできる
     ruby:
       en: It is my favorite programming language.
@@ -244,16 +256,16 @@ about:
       en: Often used for analysis in research.
       ja: 研究でお世話になってる　機械学習とか分析とか
     java:
-      en: This is how I learned the basics of object orientation.
+      en: The language I learned object-oriented programming with.
       ja: オブジェクト指向はこれで学んだ　高専の卒研でのメイン言語
     cs:
-      en: Frequent use in research and work.
+      en: Used regularly in research and at work.
       ja: 研究・業務で使用中
     others:
       en: Others
       ja: その他
       memo:
-        en: All have experience in application and system development.
+        en: I have used all of these in application and system development.
         ja: すべてアプリ・システム開発経験有り
 
 publications:
@@ -288,7 +300,7 @@ publications:
     en: Awards
     ja: 受賞
   organize:
-    en: Organizing Conference
+    en: Organized Events
     ja: 研究会やセッションの企画・開催
 
 news:

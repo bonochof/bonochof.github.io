@@ -16,7 +16,7 @@
   award-key: HUMAI2026
 
 - title:
-    en: 'Analysys on the Journal’s "Whole Contents" (Vol. 11-20)'
+    en: 'Analysis on the Journal''s "Whole Contents" (Vol. 11-20)'
     ja: 学会誌「全目次」分析（11〜20巻）
   author:
     en:
@@ -38,7 +38,7 @@
   doi: <a href="https://doi.org/10.11517/jjsai.41.4_500" target="_blank">https://doi.org/10.11517/jjsai.41.4_500</a>
 
 - title:
-    en: '[An Article Iʼve Found in Journal of the Japanese Society for Artificial Intelligence] Takashi IKEGAMI, "Collective Intelligence from Artificial Life"（2003, Vol. 18, No. 6)'
+    en: '[An Article I''ve Found in Journal of the Japanese Society for Artificial Intelligence] Takashi IKEGAMI, "Collective Intelligence from Artificial Life" (2003, Vol. 18, No. 6)'
     ja: 【私が見つけたこの一本】池上高志『人工生命から見た集合知』（2003年，18巻，6号）
   author:
     en:
@@ -58,7 +58,7 @@
   doi: <a href="https://doi.org/10.11517/jjsai.41.4_476" target="_blank">https://doi.org/10.11517/jjsai.41.4_476</a>
 
 - title:
-    en: 'Editors’ Introduction to "The 40th Anniversary of the Journal of the Japanese Society for Artificial Intelligence: PART 2"'
+    en: 'Editors'' Introduction to "The 40th Anniversary of the Journal of the Japanese Society for Artificial Intelligence: PART 2"'
     ja: 特集「学会誌40周年記念特集②」にあたって
   author:
     en:
@@ -85,7 +85,7 @@
 
 
 - title:
-    en: 'Analysys on the Journal’s "Whole Contents" (Vol. 1-10)'
+    en: 'Analysis on the Journal''s "Whole Contents" (Vol. 1-10)'
     ja: 学会誌「全目次」分析（1〜10巻）
   author:
     en:
@@ -101,13 +101,13 @@
     vol: 41
     numero: 3
     pp: 348-356
-    date: May. 2026
+    date: May 2026
   refereed: false
   journal: true
   doi: <a href="https://doi.org/10.11517/jjsai.41.3_348" target="_blank">https://doi.org/10.11517/jjsai.41.3_348</a>
 
 - title:
-    en: '[An Article Iʼve Found in Journal of the Japanese Society for Artificial Intelligence] Shun-ichi AMARI, "Past, Present and Future of Neural Network Researches"（1989, Vol. 4, No. 2)'
+    en: '[An Article I''ve Found in Journal of the Japanese Society for Artificial Intelligence] Shun-ichi AMARI, "Past, Present and Future of Neural Network Researches" (1989, Vol. 4, No. 2)'
     ja: 【私が見つけたこの一本】甘利俊一『ニューラルネットワーク研究の過去，現在，将来』（1989年，4巻，2号）
   author:
     en:
@@ -121,13 +121,13 @@
     vol: 41
     numero: 3
     pp: 339-347
-    date: May. 2026
+    date: May 2026
   refereed: false
   journal: true
   doi: <a href="https://doi.org/10.11517/jjsai.41.3_339" target="_blank">https://doi.org/10.11517/jjsai.41.3_339</a>
 
 - title:
-    en: 'The Overview of "An Article I’ve Found in Journal of the Japanese Society for Artificial Intelligence"'
+    en: 'The Overview of "An Article I''ve Found in Journal of the Japanese Society for Artificial Intelligence"'
     ja: 【私が見つけたこの一本】企画の概要について
   author:
     en:
@@ -145,13 +145,13 @@
     vol: 41
     numero: 3
     pp: 327-328
-    date: May. 2026
+    date: May 2026
   refereed: false
   journal: true
   doi: <a href="https://doi.org/10.11517/jjsai.41.3_327" target="_blank">https://doi.org/10.11517/jjsai.41.3_327</a>
 
 - title:
-    en: 'Editors’ Introduction to "The 40th Anniversary of the Journal of the Japanese Society for Artificial Intelligence"'
+    en: 'Editors'' Introduction to "The 40th Anniversary of the Journal of the Japanese Society for Artificial Intelligence"'
     ja: 特集「学会誌40周年記念特集」にあたって
   author:
     en:
@@ -171,7 +171,7 @@
     vol: 41
     numero: 3
     pp: 325-326
-    date: May. 2026
+    date: May 2026
   refereed: false
   journal: true
   doi: <a href="https://doi.org/10.11517/jjsai.41.3_325" target="_blank">https://doi.org/10.11517/jjsai.41.3_325</a>
@@ -279,7 +279,7 @@
     vol: 39
     numero: 3
     pp: 425-429
-    date: May. 2024
+    date: May 2024
   refereed: false
   journal: true
   doi: <a href="https://doi.org/10.11517/jjsai.39.3_425" target="_blank">https://doi.org/10.11517/jjsai.39.3_425</a>
@@ -392,7 +392,7 @@
   award-key: HIC2022
 
 - title:
-    en: Development of NPCs for the Thrill of the Game
+    en: Development of NPCs that Experience the Thrill of the Game
     ja: ゲームのスリルを味わうNPCの開発
   author:
     en:

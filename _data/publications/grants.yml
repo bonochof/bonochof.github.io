@@ -8,12 +8,12 @@
     en: Principal Investigator
     ja: 研究代表者
   amount:
-    en: ¥ 1,000,000
+    en: ¥1,000,000
     ja: 1,000千円
   date: Jun. 2026 - Mar. 2027
 
 - title:
-    en: Grant-in-Aid for Young Scientists
+    en: JSPS Grant-in-Aid for Young Scientists (KAKENHI)
     ja: 日本学術振興会（JSPS）科研費 若手研究
   theme:
     en: Multi-Agent Language Emergence Based on Functional Requirements and Elucidation of Structuring Principles
@@ -22,7 +22,7 @@
     en: Principal Investigator
     ja: 研究代表者
   amount:
-    en: ¥ 4,030,000
+    en: ¥4,030,000
     ja: 4,030千円
   date: Apr. 2026 - Mar. 2029
 
@@ -36,12 +36,12 @@
     en: Principal Investigator
     ja: 研究代表者
   amount:
-    en: ¥ 2,500,000
+    en: ¥2,500,000
     ja: 2,500千円
   date: Apr. 2026 - Mar. 2029
 
 - title:
-    en: Foudation for the Fusion Of Science and Technology (FOST)
+    en: Foundation for the Fusion Of Science and Technology (FOST)
     ja: 科学技術融合振興財団（FOST）
   theme:
     en: Developing NPCs to Evolve Strategies Using LLM
@@ -50,7 +50,7 @@
     en: Co-Investigator
     ja: 研究分担者
   amount:
-    en: ¥ 285,000
+    en: ¥285,000
     ja: 285千円
   date: Feb. 2025 - Feb. 2026
 
@@ -64,7 +64,7 @@
     en: Principal Investigator
     ja: 研究代表者
   amount:
-    en: ¥ 1,500,000
+    en: ¥1,500,000
     ja: 1,500千円
   date: Apr. 2024 - Mar. 2026
 
@@ -78,7 +78,7 @@
     en: Principal Investigator
     ja: 研究代表者
   amount:
-    en: ¥ 500,000
+    en: ¥500,000
     ja: 500千円
   date: Sep. 2022 - Mar. 2023
 
@@ -92,21 +92,21 @@
     en: Principal Investigator
     ja: 研究代表者
   amount:
-    en: $ 12,000
+    en: $12,000
     ja: $ 12,000
   date: Aug. 2022 - Aug. 2023
 
 - title:
-    en: Foudation for the Fusion Of Science and Technology (FOST)
+    en: Foundation for the Fusion Of Science and Technology (FOST)
     ja: 科学技術融合振興財団（FOST）
   theme:
-    en: Developing NPCs that Thrill by Combining Instinct and Learned Value Functions
+    en: Developing NPCs that Experience Thrills by Combining Instinct and Learned Value Functions
     ja: 本能と学習による価値を併せ持つことでスリルを味わうNPCの開発
   role:
     en: Principal Investigator
     ja: 研究代表者
   amount:
-    en: ¥ 300,000
+    en: ¥300,000
     ja: 300千円
   date: Feb. 2022 - Feb. 2023
   award-key: FOST2024
@@ -121,6 +121,6 @@
     en: Co-Investigator
     ja: 研究分担者
   amount:
-    en: ¥ 500,000
+    en: ¥500,000
     ja: 500千円
   date: Nov. 2020 -

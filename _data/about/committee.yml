@@ -2,13 +2,23 @@
   disc-key: jsai-editor-d
   start: 2026
 
+- name-key: jsai2027-oral
+  disc-key: jsai2027-oral-d
+  start: 2026
+
+- name-key: ieice2027
+  disc-key: ieice2027-d
+  start: 2026
+
 - name-key: ieice2026
   disc-key: ieice2026-d
   start: 2025
+  end: 2026
 
 - name-key: jsai2026-award
   disc-key: jsai2026-award-d
   start: 2025
+  end: 2026
 
 - name-key: ieice
   disc-key: ieice-hcs-d

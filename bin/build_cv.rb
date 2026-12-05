@@ -80,7 +80,7 @@ def authors(val)
   (list || []).map { |a| a.to_s.strip }.join('，')
 end
 
-# Extract the year (last whitespace token) from a date string like "May. 2024".
+# Extract the year (last whitespace token) from a date string like "May 2024".
 def year_of(date)
   plain(date).split(' ').last
 end

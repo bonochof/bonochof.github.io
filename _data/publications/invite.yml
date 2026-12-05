@@ -12,8 +12,8 @@
       - 和泉 潔
   in:
     title:
-      en: <a href="https://sites.google.com/view/ikegamilabsimposium" target="_blank">JSAI Joint Conference on Special Interest Groups on Artificial Intelligence (SIGAIs 2026)</a>
-      ja: <a href="https://sites.google.com/view/ikegamilabsimposium" target="_blank">人工知能学会合同研究会2026 (SIGAIs2026)</a>
+      en: <a href="https://www.ai-gakkai.or.jp/sigais2026/" target="_blank">JSAI Joint Conference on Special Interest Groups on Artificial Intelligence (SIGAIs 2026)</a>
+      ja: <a href="https://www.ai-gakkai.or.jp/sigais2026/" target="_blank">人工知能学会合同研究会2026 (SIGAIs2026)</a>
     date: Dec. 2026
   refereed: false
   oral-presentation: false
@@ -60,7 +60,7 @@
     title:
       en: Advanced Lecture on Systems Innovation, The University of Tokyo
       ja: 東京大学大学院工学系研究科システム創成学特別講義1
-    date: May. 2025
+    date: May 2025
 
 - title:
     en: Multi-Agent Models for Emergence of Individuality from Collective Interaction
@@ -144,10 +144,10 @@
     title:
       en: Informatics Seminar, Faculty of Business Administration, Tokoha University
       ja: 常葉大学 経営学部 情報学ゼミナール
-    date: May. 2021
+    date: May 2021
 
 - title:
-    en: 2nd Smalruby Programming Koshien Finals, Talk Session
+    en: The 2nd Smalruby Programming Koshien Finals, Talk Session
     ja: 第2回スモウルビー・プログラミング甲子園決勝大会 トークセッション
   author:
     en:
@@ -160,7 +160,7 @@
       - 池澤 あやか
   in:
     title:
-      en: 2nd Smalruby Programming Koshien Finals
+      en: The 2nd Smalruby Programming Koshien Finals
       ja: 第2回スモウルビー・プログラミング甲子園決勝大会
     date: Mar. 2017
 

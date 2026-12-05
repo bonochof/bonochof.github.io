@@ -4,7 +4,7 @@
   award:
     en: JSAI Annual Conference Award
     ja: 全国大会優秀賞
-  date: July. 2026
+  date: Jul. 2026
   key: JSAI2026
 
 - title:
@@ -22,11 +22,11 @@
   award:
     en: JSAI Annual Conference Student Incentive Award
     ja: 全国大会学生奨励賞
-  date: May. 2024
+  date: May 2024
   key: JSAI2024
 
 - title:
-    en: Foudation for the Fusion Of Science and Technology (FOST)
+    en: Foundation for the Fusion Of Science and Technology (FOST)
     ja: 科学技術融合振興財団（FOST）
   award:
     en: FOST Award
@@ -64,7 +64,7 @@
     en: Graduate School of Integrated Science and Technology, Shizuoka University
     ja: 静岡大学大学院総合科学技術研究科
   award:
-    en: Dean's Award of Informatics
+    en: Department Head's Award of Informatics
     ja: 情報学専攻長賞
   date: Mar. 2022
 
@@ -91,7 +91,7 @@
   award:
     en: Special Jury Award
     ja: 審査員特別賞
-  date: May. 2021
+  date: May 2021
 
 - title:
     en: HAI Symposium 2021
@@ -111,7 +111,7 @@
   date: Dec. 2020
 
 - title:
-    en: The 3rd Shizuoka Tech Grand Prix
+    en: The 3rd Shizuoka Tech Plan Grand Prix
     ja: 第3回静岡テックプラングランプリ
   award:
     en:
@@ -159,7 +159,7 @@
       - The Institute of Electrical and Information Engineers Award
       - Distinguished Service Award
       - Outstanding Achievement Award
-      - Outstanding Graduate Student Award
+      - Outstanding Graduate Award
     ja:
       - 電気情報学会賞
       - 功労賞
@@ -180,6 +180,6 @@
     en: The 1st Smalruby Programming Koshien
     ja: 第1回スモウルビー・プログラミング甲子園
   award:
-    en: Championship
+    en: Champion
     ja: 優勝
   date: Mar. 2016
