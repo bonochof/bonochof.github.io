@@ -333,6 +333,18 @@ table {
     @include media-query($on-palm) {
       margin-left: 0px;
     }
+
+    .name-en {
+      white-space: nowrap;
+    }
+    @include media-query($on-laptop) {
+      .name-sep {
+        display: none;
+      }
+      .name-en {
+        display: block;
+      }
+    }
   }
 
   .description {
@@ -358,6 +370,14 @@ table {
     grid-template-columns: 2fr;
   }
   grid-gap: 10px;
+
+  > * {
+    min-width: 0;
+  }
+
+  iframe {
+    max-width: 100%;
+  }
 }
 
 .twitter {
@@ -535,6 +555,8 @@ table {
 
   .detail {
     display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
     &:not(:last-child)::after {
       content: '';
       margin-right: 10px;

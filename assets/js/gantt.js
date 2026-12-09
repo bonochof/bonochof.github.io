@@ -57,8 +57,16 @@
 
       requestAnimationFrame(function () {
         if (bar.offsetWidth < yearEl.offsetWidth + 12) {
+          var trackEl = bar.parentNode;
+          var labelW = yearEl.offsetWidth + 8;
+          var fitsRight = bar.offsetLeft + bar.offsetWidth + labelW <= trackEl.offsetWidth;
+          var fitsLeft = bar.offsetLeft >= labelW;
           yearEl.style.left = 'auto';
-          yearEl.style.right = '-' + (yearEl.offsetWidth + 8) + 'px';
+          if (fitsRight || !fitsLeft) {
+            yearEl.style.right = '-' + labelW + 'px';
+          } else {
+            yearEl.style.right = 'calc(100% + 8px)';
+          }
           yearEl.style.color = '#888';
         }
       });

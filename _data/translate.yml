@@ -1,7 +1,7 @@
 profile:
   name:
     en: Ryosuke Takata
-    ja: <ruby>高田 亮介<rp>（</rp><rt>たかた りょうすけ</rt><rp>）</rp></ruby> / Ryosuke Takata
+    ja: <ruby>高田 亮介<rp>（</rp><rt>たかた りょうすけ</rt><rp>）</rp></ruby><span class="name-sep"> / </span><span class="name-en">Ryosuke Takata</span>
   description:
     en: Project Researcher at the University of Tokyo<br><br>
     ja: "東京大学 特任研究員<br><br>研究分野: 人工生命，人工社会，進化計算，ゲームAI"
