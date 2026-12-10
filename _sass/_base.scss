@@ -361,7 +361,7 @@ table {
   grid-template-areas:
     "facebook twitter"
     "youtube twitter";
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: minmax(0, 1fr) 250px;
   @include media-query($home-min-width) {
     grid-template-areas:
       "facebook"
@@ -377,6 +377,17 @@ table {
 
   iframe {
     max-width: 100%;
+  }
+}
+
+.facebook {
+  grid-area: facebook;
+  overflow: hidden;
+
+  iframe {
+    display: block;
+    max-width: none;
+    transform-origin: top left;
   }
 }
 

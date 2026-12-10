@@ -20,7 +20,22 @@
 
 <div class="wrapper-home">
   <div class="facebook">
-    <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fryosuke.takata.9%2Fposts%2Fpfbid02XdPjgAdoiCKakt7uEQ41scGL153nhuxwEcgHB8nXBRMif4BrjYf6BDpn8nbEVZu6l&show_text=true&width=500" width="500" height="444" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+    <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fryosuke.takata.9%2Fposts%2Fpfbid0N55CVkzXuzaedMvXC8kymweN7uxNgb7JiYUtm1E2AScNgk1CVtHnFU7FGFwdDidLl&show_text=true&width=500" width="500" height="481" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+    <script>
+      (function () {
+        var box = document.querySelector('.facebook');
+        var frame = box.querySelector('iframe');
+        var w = Number(frame.getAttribute('width'));
+        var h = Number(frame.getAttribute('height'));
+        function fit() {
+          var scale = Math.min(1, box.clientWidth / w);
+          frame.style.transform = 'scale(' + scale + ')';
+          box.style.height = (h * scale) + 'px';
+        }
+        fit();
+        window.addEventListener('resize', fit);
+      })();
+    </script>
   </div>
 
   <div class="youtube">
