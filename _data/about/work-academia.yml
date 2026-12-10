@@ -5,47 +5,57 @@
 
 - name-key: ut-izumi
   disc-key: proj
+  type: research
   start: 2025
 
 - name-key: jsps
   disc-key: pd
+  type: research
   start: 2025
   end: 2026
 
 - name-key: ut-ta
   disc-key: ta-ikeg
+  type: education
   start: 2024
   end: 2025
 
 - name-key: jsps
   disc-key: dc2
+  type: research
   start: 2024
   end: 2025
 
 - name-key: sn-part
   disc-key: sn-ptl
+  type: education
   start: 2024
 
 - name-key: ut-mzero
   disc-key: researcher
+  type: research
   start: 2023
   end: 2024
 
 - name-key: tk-part
   disc-key: tk-ptl
+  type: education
   start: 2023
 
 - name-key: ut-izumi
   disc-key: dev
+  type: research
   start: 2022
   end: 2023
 
 - name-key: su-research
   disc-key: ra
+  type: research
   start: 2020
   end: 2022
 
 - name-key: su-part
   disc-key: tutor
+  type: education
   start: 2020
   end: 2021

@@ -1,5 +1,4 @@
 (function () {
-  // Today as fractional year (e.g. 2026.21 for mid-March 2026)
   var now = new Date();
   var yearStart = new Date(now.getFullYear(), 0, 1);
   var yearEnd = new Date(now.getFullYear() + 1, 0, 1);
@@ -9,7 +8,6 @@
   var gantts = document.querySelectorAll('.gantt');
   if (gantts.length === 0) return;
 
-  // Find global min/max across ALL gantt charts on the page
   var globalMin = Infinity;
   var dataMax = -Infinity;
 
@@ -26,8 +24,11 @@
   var range = NOW_FRAC - scaleMin;
   if (range <= 0) return;
 
+  var TICK_STEP = 5;
   var ticks = [];
-  for (var y = scaleMin; y <= THIS_YEAR; y++) { ticks.push(y); }
+  for (var y = Math.ceil(scaleMin); y <= THIS_YEAR; y++) {
+    if (y % TICK_STEP === 0) ticks.push(y);
+  }
 
   gantts.forEach(function (gantt) {
     var rows = gantt.querySelectorAll('.gantt-row');
@@ -40,38 +41,28 @@
 
       var leftPct = (s - scaleMin) / range * 100;
       var widthPct = (e - s) / range * 100;
-      if (widthPct < 1.5) widthPct = 1.5;
+      if (widthPct < 3) widthPct = 3;
+      if (leftPct + widthPct > 100) leftPct = 100 - widthPct;
 
       bar.style.left = leftPct + '%';
       bar.style.width = widthPct + '%';
 
       if (!row.dataset.end) {
         bar.classList.add('ongoing');
+        row.classList.add('ongoing');
       }
 
-      // Add year label inside bar
-      var yearEl = document.createElement('span');
-      yearEl.className = 'gantt-bar-year';
-      yearEl.textContent = s + ' – ' + (row.dataset.end || '');
-      bar.appendChild(yearEl);
+      var periodEl = document.createElement('div');
+      periodEl.className = 'gantt-period';
+      if (!row.dataset.end) {
+        periodEl.textContent = s + ' –';
+      } else if (parseInt(row.dataset.end) === s) {
+        periodEl.textContent = String(s);
+      } else {
+        periodEl.textContent = s + ' – ' + row.dataset.end;
+      }
+      row.insertBefore(periodEl, row.firstChild);
 
-      requestAnimationFrame(function () {
-        if (bar.offsetWidth < yearEl.offsetWidth + 12) {
-          var trackEl = bar.parentNode;
-          var labelW = yearEl.offsetWidth + 8;
-          var fitsRight = bar.offsetLeft + bar.offsetWidth + labelW <= trackEl.offsetWidth;
-          var fitsLeft = bar.offsetLeft >= labelW;
-          yearEl.style.left = 'auto';
-          if (fitsRight || !fitsLeft) {
-            yearEl.style.right = '-' + labelW + 'px';
-          } else {
-            yearEl.style.right = 'calc(100% + 8px)';
-          }
-          yearEl.style.color = '#888';
-        }
-      });
-
-      // Grid lines
       var track = row.querySelector('.gantt-track');
       if (!track) return;
       var grid = document.createElement('div');
@@ -84,7 +75,6 @@
       track.insertBefore(grid, track.firstChild);
     });
 
-    // Build scale
     var scale = gantt.querySelector('.gantt-scale');
     if (!scale) return;
     for (var t = 0; t < ticks.length; t++) {

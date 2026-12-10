@@ -45,6 +45,12 @@ about:
   work:
     en: Work Experience
     ja: 職歴
+    research:
+      en: Research
+      ja: 研究
+    education:
+      en: Teaching
+      ja: 教育
     academia:
       en: Academic
       ja: アカデミア
@@ -53,7 +59,7 @@ about:
         ja: 東京大学大学院総合文化研究科
       jsps:
         en: Japan Society for the Promotion of Science (JSPS)
-        ja: 日本学術振興会（学振）
+        ja: 日本学術振興会
       teu:
         en: Tokyo University of Technology
         ja: 東京工科大学
@@ -88,8 +94,8 @@ about:
         en: Research and development
         ja: 研究開発
       sn-ptl:
-        en: 'Part-time lecturer<br>　1st semester: "Applied Programming 2"<br>　2nd semester: "Operating System"'
-        ja: 兼任講師<br>　前期『応用プログラミング2』<br>　後期『オペレーティングシステム』
+        en: 'Part-time lecturer<br>　1st semester: "Applied Programming 2"<br>　2nd semester: "Operating System" (AY2025 only)'
+        ja: 兼任講師<br>　前期『応用プログラミング2』<br>　後期『オペレーティングシステム』（2025年度のみ）
       dc2:
         en: Research fellow (DC2)
         ja: 特別研究員（DC2）
@@ -97,20 +103,20 @@ about:
         en: Research fellow (PD)
         ja: 特別研究員（PD）
       tk-ptl:
-        en: 'Part-time lecturer<br>　1st semester: "Programming", "Information Literacy 1"<br>　2nd semester: "Programming", "Information Literacy 2", "Information Network"'
-        ja: 非常勤講師<br>　前期『プログラミング』，『情報リテラシーⅠ』<br>　後期『プログラミング』，『情報リテラシーⅡ』，『情報ネットワーク』
+        en: 'Part-time lecturer<br>　2nd semester: "Information Network"<br>　1st semester: "Programming", "Information Literacy 1" (until AY2025)<br>　2nd semester: "Programming", "Information Literacy 2" (until AY2025)'
+        ja: 非常勤講師<br>　後期『情報ネットワーク』<br>　前期『プログラミング』，『情報リテラシーⅠ』（2025年度まで）<br>　後期『プログラミング』，『情報リテラシーⅡ』（2025年度まで）
       ra:
         en: Research assistant
         ja: 研究補佐員
       tutor:
-        en: Part-time teaching staff
-        ja: パート教務職員
+        en: 'Part-time teaching staff<br>　Full year: "Introduction to Mathematics and Data Science"'
+        ja: パート教務職員<br>　通年『数理・データサイエンス入門』
       ta-ikeg:
         en: 'Teaching assistant<br>　A semester: "Complex Systems"'
         ja: ティーチングアシスタント<br>　Aセメスター『複雑系科学』
     programming:
       en: Engineering
-      ja: 開発/技術
+      ja: 技術開発
       simulacra:
         en: Simulacra Inc.
         ja: 株式会社Simulacra
@@ -130,17 +136,17 @@ about:
         en: Researcher
         ja: 研究員
       mtm2:
-        en: VR development of the installation work <a href="https://mtm2.alternativemachine.co.jp" target="_blank">"Mind Time Machine II"</a> (contract work)
-        ja: 体験型VRインスタレーション作品<a href="https://mtm2.alternativemachine.co.jp" target="_blank">「マインド・タイム・マシンⅡ」</a>VRシステム開発（業務委託）
+        en: VR development of the installation work <a href="https://mtm2.alternativemachine.co.jp" target="_blank">"Mind Time Machine II"</a>
+        ja: 体験型VRインスタレーション作品<a href="https://mtm2.alternativemachine.co.jp" target="_blank">「マインド・タイム・マシンⅡ」</a>VRシステム開発
       cad:
-        en: 3D CAD software development (contract work)
-        ja: 3次元CADソフトウェア開発（業務委託）
+        en: 3D CAD software development
+        ja: 3次元CADソフトウェア開発
       image:
-        en: Image processing software development (contract work)
-        ja: 画像処理アプリケーション開発（業務委託）
+        en: Image processing software development
+        ja: 画像処理アプリケーション開発
     swimming:
       en: Swimming
-      ja: 水泳/指導
+      ja: 水泳指導
       a1:
         en: Sports Club A-1 Sasazuka
         ja: スポーツクラブA-1笹塚

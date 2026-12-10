@@ -5,86 +5,77 @@
 <h2>{{ site.data.translate.about.education[page.lang] }}</h2>
 
 <div class="gantt">
-  <div class="gantt-row" data-start="2022" data-end="2025">
-    <div class="gantt-label">{{ site.data.translate.about.education.doctor[page.lang] }}</div>
+{%- assign edu_rows = "doctor:2022:2025,graduate:2020:2022,undergraduate:2018:2020,kosen:2013:2018" | split: "," -%}
+{%- for edu_row in edu_rows -%}
+  {%- assign edu = edu_row | split: ":" -%}
+  {%- assign text = site.data.translate.about.education[edu.first][page.lang] -%}
+  {%- if page.lang == 'ja' -%}
+    {%- assign parts = text | split: '，' -%}
+    {%- assign chunks = parts.first | split: ' ' -%}
+    {%- assign joiner = '' -%}
+  {%- else -%}
+    {%- assign parts = text | split: '. ' -%}
+    {%- assign chunks = parts.first | split: ', ' -%}
+    {%- assign joiner = ',' -%}
+  {%- endif -%}
+  {%- assign degree = parts.last | strip -%}
+  {%- assign last_char = degree | slice: -1 -%}
+  {%- if last_char == '.' -%}{%- assign degree_size = degree | size | minus: 1 -%}{%- assign degree = degree | slice: 0, degree_size -%}{%- endif -%}
+  <div class="gantt-row" data-start="{{ edu[1] }}" data-end="{{ edu[2] }}">
+    <div class="gantt-label"><span class="gantt-org">{%- for c in chunks -%}{%- if page.lang == 'ja' and forloop.index > 2 -%}{%- break -%}{%- endif -%}<span class="gantt-chunk">{{ c }}{%- unless forloop.last -%}{{ joiner }}{%- endunless -%}</span> {% endfor -%}</span>
+      {%- if parts.size > 1 -%}
+      <span class="gantt-degree">{{ degree }}</span>
+      {%- endif -%}
+    </div>
     <div class="gantt-track"><div class="gantt-bar"></div></div>
   </div>
-  <div class="gantt-row" data-start="2020" data-end="2022">
-    <div class="gantt-label">{{ site.data.translate.about.education.graduate[page.lang] }}</div>
-    <div class="gantt-track"><div class="gantt-bar"></div></div>
-  </div>
-  <div class="gantt-row" data-start="2018" data-end="2020">
-    <div class="gantt-label">{{ site.data.translate.about.education.undergraduate[page.lang] }}</div>
-    <div class="gantt-track"><div class="gantt-bar"></div></div>
-  </div>
-  <div class="gantt-row" data-start="2013" data-end="2018">
-    <div class="gantt-label">{{ site.data.translate.about.education.kosen[page.lang] }}</div>
-    <div class="gantt-track"><div class="gantt-bar"></div></div>
-  </div>
+{%- endfor -%}
   <div class="gantt-scale"></div>
 </div>
 
 <h2>{{ site.data.translate.about.work[page.lang] }}</h2>
 
-<h3>{{ site.data.translate.about.work.academia[page.lang] }}</h3>
+{%- assign work_sections = "research:academia,education:academia,programming:programming,swimming:swimming,other:other" | split: "," -%}
+{%- for work_section in work_sections -%}
+{%- assign section = work_section | split: ":" -%}
+{%- assign work_file = "work-" | append: section.last -%}
+{%- assign t = site.data.translate.about.work[section.last] -%}
+<h3>{{ site.data.translate.about.work[section.first][page.lang] }}</h3>
 <div class="gantt">
-{%- for data in site.data.about.work-academia -%}
-  {%- if data.name-key -%}
+{%- for data in site.data.about[work_file] -%}
+  {%- if data.name-key -%}{%- if section.last != "academia" or data.type == section.first -%}
+  {%- assign parts = t[data.disc-key][page.lang] | split: '<br>' -%}
   <div class="gantt-row" data-start="{{ data.start }}" {% if data.end %}data-end="{{ data.end }}"{% endif %}>
-    <div class="gantt-label">{{ site.data.translate.about.work.academia[data.name-key][page.lang] }}{%- if data.disc-key -%}<span class="gantt-sub">{{ site.data.translate.about.work.academia[data.disc-key][page.lang] }}</span>{%- endif -%}</div>
+    <div class="gantt-label"><span class="gantt-org">{{ t[data.name-key][page.lang] }} </span><span class="gantt-role">{{ parts.first }}</span>
+      {%- if parts.size > 1 -%}
+      <details class="gantt-more"><summary>{%- if page.lang == 'ja' -%}担当科目{%- else -%}Courses{%- endif -%}</summary>
+        {%- for p in parts offset:1 -%}<div>{{ p | remove_first: '　' | strip }}</div>{%- endfor -%}
+      </details>
+      {%- endif -%}
+    </div>
     <div class="gantt-track"><div class="gantt-bar"></div></div>
   </div>
-  {%- endif -%}
+  {%- endif -%}{%- endif -%}
 {%- endfor -%}
   <div class="gantt-scale"></div>
 </div>
-
-<h3>{{ site.data.translate.about.work.programming[page.lang] }}</h3>
-<div class="gantt">
-{%- for data in site.data.about.work-programming -%}
-  {%- if data.name-key -%}
-  <div class="gantt-row" data-start="{{ data.start }}" {% if data.end %}data-end="{{ data.end }}"{% endif %}>
-    <div class="gantt-label">{{ site.data.translate.about.work.programming[data.name-key][page.lang] }}{%- if data.disc-key -%}<span class="gantt-sub">{{ site.data.translate.about.work.programming[data.disc-key][page.lang] }}</span>{%- endif -%}</div>
-    <div class="gantt-track"><div class="gantt-bar"></div></div>
-  </div>
-  {%- endif -%}
-{%- endfor -%}
-  <div class="gantt-scale"></div>
-</div>
-
-<h3>{{ site.data.translate.about.work.swimming[page.lang] }}</h3>
-<div class="gantt">
-{%- for data in site.data.about.work-swimming -%}
-  {%- if data.name-key -%}
-  <div class="gantt-row" data-start="{{ data.start }}" {% if data.end %}data-end="{{ data.end }}"{% endif %}>
-    <div class="gantt-label">{{ site.data.translate.about.work.swimming[data.name-key][page.lang] }}{%- if data.disc-key -%}<span class="gantt-sub">{{ site.data.translate.about.work.swimming[data.disc-key][page.lang] }}</span>{%- endif -%}</div>
-    <div class="gantt-track"><div class="gantt-bar"></div></div>
-  </div>
-  {%- endif -%}
-{%- endfor -%}
-  <div class="gantt-scale"></div>
-</div>
-
-<h3>{{ site.data.translate.about.work.other[page.lang] }}</h3>
-<div class="gantt">
-{%- for data in site.data.about.work-other -%}
-  {%- if data.name-key -%}
-  <div class="gantt-row" data-start="{{ data.start }}" {% if data.end %}data-end="{{ data.end }}"{% endif %}>
-    <div class="gantt-label">{{ site.data.translate.about.work.other[data.name-key][page.lang] }}{%- if data.disc-key -%}<span class="gantt-sub">{{ site.data.translate.about.work.other[data.disc-key][page.lang] }}</span>{%- endif -%}</div>
-    <div class="gantt-track"><div class="gantt-bar"></div></div>
-  </div>
-  {%- endif -%}
-{%- endfor -%}
-  <div class="gantt-scale"></div>
-</div>
+{%- endfor %}
 
 <h2>{{ site.data.translate.about.committee[page.lang] }}</h2>
 
 <div class="gantt">
+{%- assign t = site.data.translate.about.committee -%}
 {%- for data in site.data.about.committee -%}
   {%- if data.name-key -%}
+  {%- assign parts = t[data.disc-key][page.lang] | split: '<br>' -%}
   <div class="gantt-row" data-start="{{ data.start }}" {% if data.end %}data-end="{{ data.end }}"{% endif %}>
-    <div class="gantt-label">{{ site.data.translate.about.committee[data.name-key][page.lang] }}{%- if data.disc-key -%}<span class="gantt-sub">{{ site.data.translate.about.committee[data.disc-key][page.lang] }}</span>{%- endif -%}</div>
+    <div class="gantt-label"><span class="gantt-org">{{ t[data.name-key][page.lang] }} </span><span class="gantt-role">{{ parts.first }}</span>
+      {%- if parts.size > 1 -%}
+      <details class="gantt-more"><summary>{%- if page.lang == 'ja' -%}担当科目{%- else -%}Courses{%- endif -%}</summary>
+        {%- for p in parts offset:1 -%}<div>{{ p | remove_first: '　' | strip }}</div>{%- endfor -%}
+      </details>
+      {%- endif -%}
+    </div>
     <div class="gantt-track"><div class="gantt-bar"></div></div>
   </div>
   {%- endif -%}
@@ -117,15 +108,12 @@
   </div>
   {%- endif -%}
 {%- endfor -%}
-  <div class="gantt-scale"></div>
-</div>
-
-<div class="lang-others">
-  <div class="lang-others-title">{{ site.data.translate.about.programming.others[page.lang] }}</div>
-  <div class="lang-others-chips">
-    {%- for data in site.data.about.programming.last.others -%}
-    <span class="lang-chip">{{ data }}</span>
-    {%- endfor -%}
+  <div class="gantt-row lang-others">
+    <div class="gantt-period"></div>
+    <div class="gantt-label"><strong>{{ site.data.translate.about.programming.others[page.lang] }}</strong>
+      <span class="lang-others-list">{{ site.data.about.programming.last.others | join: ' / ' }}</span>
+      <span class="gantt-sub">{{ site.data.translate.about.programming.others.memo[page.lang] }}</span>
+    </div>
   </div>
-  <div class="lang-others-note">{{ site.data.translate.about.programming.others.memo[page.lang] }}</div>
+  <div class="gantt-scale"></div>
 </div>
