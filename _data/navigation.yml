@@ -1,11 +1,11 @@
 en:
+  - en/index.md
+  - en/about.md
+  - en/works.md
+  - en/news.md
+
+ja:
   - index.md
   - about.md
   - works.md
   - news.md
-
-ja:
-  - ja/index.md
-  - ja/about.md
-  - ja/works.md
-  - ja/news.md

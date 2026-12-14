@@ -2,7 +2,7 @@
 layout: default
 title: Works
 permalink: /works/
-lang: en
+lang: ja
 ---
 
 {%- include contents/works.html -%}

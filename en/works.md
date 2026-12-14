@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Works
-permalink: /ja/works/
-lang: ja
+permalink: /en/works/
+lang: en
 ---
 
 {%- include contents/works.html -%}

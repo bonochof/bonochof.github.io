@@ -2,7 +2,7 @@
 layout: default
 title: About
 permalink: /about/
-lang: en
+lang: ja
 ---
 
 {%- include contents/about.html -%}

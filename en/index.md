@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Home
-lang: ja
+lang: en
 ---
 
 {%- include contents/index.html -%}

@@ -1,0 +1,17 @@
+---
+permalink: /ja/news/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ site.title }}</title>
+    <link rel="canonical" href="{{ "/news/" | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ "/news/" | relative_url }}">
+    <script>location.replace("{{ "/news/" | relative_url }}" + location.search + location.hash);</script>
+  </head>
+  <body>
+    <a href="{{ "/news/" | relative_url }}">{{ "/news/" | absolute_url }}</a>
+  </body>
+</html>

@@ -1,8 +1,8 @@
 ---
 layout: default
 title: About
-permalink: /ja/about/
-lang: ja
+permalink: /en/about/
+lang: en
 ---
 
 {%- include contents/about.html -%}

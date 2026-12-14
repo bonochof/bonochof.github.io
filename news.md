@@ -2,7 +2,7 @@
 layout: default
 title: News
 permalink: /news/
-lang: en
+lang: ja
 ---
 
 {%- include contents/news.html -%}

@@ -1,0 +1,17 @@
+---
+permalink: /ja/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ site.title }}</title>
+    <link rel="canonical" href="{{ "/" | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ "/" | relative_url }}">
+    <script>location.replace("{{ "/" | relative_url }}" + location.search + location.hash);</script>
+  </head>
+  <body>
+    <a href="{{ "/" | relative_url }}">{{ "/" | absolute_url }}</a>
+  </body>
+</html>

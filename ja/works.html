@@ -1,0 +1,17 @@
+---
+permalink: /ja/works/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ site.title }}</title>
+    <link rel="canonical" href="{{ "/works/" | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ "/works/" | relative_url }}">
+    <script>location.replace("{{ "/works/" | relative_url }}" + location.search + location.hash);</script>
+  </head>
+  <body>
+    <a href="{{ "/works/" | relative_url }}">{{ "/works/" | absolute_url }}</a>
+  </body>
+</html>
