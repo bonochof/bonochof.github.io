@@ -1,3 +1,24 @@
+- title:
+    en: An Empirical Investigation into the Effects of Cognitive Speech Act\with Color Discrimination on Reaction Movement Under Irregular Stimuli
+    ja: 不規則な刺激に対する色弁別を伴う認知的発話が反応動作に及ぼす影響に関する実証研究
+  author:
+    en:
+      - Masatoshi Yamada
+      - <span style="font-weight:bold;text-decoration:underline">Ryosuke Takata</span>
+    ja:
+      - 山田 雅敏
+      - <span style="font-weight:bold;text-decoration:underline">高田 亮介</span>
+  in:
+    title:
+      en: Transactions of the Japanese Society for Artificial Intelligence
+      ja: 人工知能学会論文誌
+    #vol: 
+    #numero: 
+    #pp: 
+    date: (in press)
+  refereed: true
+  #doi: <a href="https://doi.org/10.18894/0002000319" target="_blank">https://doi.org/10.18894/0002000319</a>
+
 - title: Evolution of Collective Behavior from Individually Optimized Chemotactic Agents
   author:
     - <span style="font-weight:bold;text-decoration:underline">Ryosuke Takata</span>
