@@ -1,4 +1,26 @@
 - title:
+    en: 'Students Forum (136) Interview with Prof. Youichiro Miyake "Game AI as a Frontier: In Search of Intelligence with a Body and a World"'
+    ja: 学生フォーラム〔第136回〕三宅陽一郎先生インタビュー「ゲームAIというフロンティア—身体と世界をもつ知能を求めて」
+  author:
+    en:
+      - Hiroshi Sakuma
+      - <span style="font-weight:bold;text-decoration:underline">Ryosuke Takata</span>
+    ja:
+      - 佐久間 洋司
+      - <span style="font-weight:bold;text-decoration:underline">高田 亮介</span>
+  in:
+    title:
+      en: Journal of the Japanese Society for Artificial Intelligence
+      ja: 人工知能
+    vol: 41
+    numero: 6
+    pp: 904-908
+    date: Nov. 2026
+  refereed: false
+  journal: true
+  doi: <a href="https://doi.org/10.11517/jjsai.41.6_904" target="_blank">https://doi.org/10.11517/jjsai.41.6_904</a>
+
+- title:
     en: Emergence of Organized Collective Behavior from Kick the Can Game
     ja: 缶蹴り遊びから創発する組織化された集団行動
   author:
